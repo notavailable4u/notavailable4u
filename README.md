@@ -1,4 +1,4 @@
-### Hi, I’m Patrick T.N. Gannon (@notavailable4u). I'm a Frontend Developer with a Full Stack Certification who builds responsive, accessible applications with React, Typescript, and Vite, connecting them to RESTful APIs like Open-Meteo and Google Calendar.
+### Hi, I’m Patrick T.N. Gannon (@notavailable4u). I'm a Frontend Developer with a Full Stack Certification who leverages the latest AI Coding Tools to build responsive, accessible applications with React, Typescript, and Vite, connecting them to RESTful APIs like Open-Meteo and Google Calendar.
 
 - Currently looking for an entry level developer position.
 - Pronouns: he/him
